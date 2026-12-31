@@ -11,9 +11,9 @@
     <meta property="og:description" content="Pipelines con Python, SQL, dbt y Snowflake, y dashboards en Power BI. Santiago, Chile.">
     <meta property="og:image" content="https://mvt3.github.io/assets/img/perfil.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=3">
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js?v=3" defer></script>
 </head>
 <body>
     <!-- Navegación -->
@@ -32,6 +32,14 @@
     <main>
         <!-- Presentación -->
         <section id="inicio" class="hero">
+            <svg class="hero-flow" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path pathLength="100" class="flow-line" d="M-40 120 C 260 40, 420 260, 720 170 S 1180 60, 1480 150"/>
+                    <path pathLength="100" class="flow-data" d="M-40 120 C 260 40, 420 260, 720 170 S 1180 60, 1480 150"/>
+                    <path pathLength="100" class="flow-line" d="M-40 210 C 240 260, 460 90, 760 190 S 1200 270, 1480 90"/>
+                    <path pathLength="100" class="flow-data" d="M-40 210 C 240 260, 460 90, 760 190 S 1200 270, 1480 90"/>
+                    <path pathLength="100" class="flow-line" d="M-40 60 C 300 180, 520 40, 780 120 S 1160 220, 1480 220"/>
+                    <path pathLength="100" class="flow-data" d="M-40 60 C 300 180, 520 40, 780 120 S 1160 220, 1480 220"/>
+            </svg>
             <div class="container hero-content">
                 <div class="hero-text">
                     <h1>Mauro Valenzuela Tobar</h1>
@@ -46,6 +54,7 @@
                 </div>
                 <img src="assets/img/perfil.jpg" alt="Foto de Mauro Valenzuela Tobar" class="hero-photo" width="800" height="800">
             </div>
+            <a href="#proyectos" class="hero-scroll" aria-label="Bajar a proyectos"><i class="fas fa-chevron-down" aria-hidden="true"></i></a>
         </section>
 
         <!-- Proyectos -->
@@ -148,24 +157,23 @@
         <section id="experiencia" class="section section-alt">
             <div class="container">
                 <h2>Experiencia y formación</h2>
-                <dl class="timeline">
-                    <div>
-                        <dt>Analista de Datos</dt>
-                        <dd>BI&amp;DATA (Walmart Chile)</dd>
-                        <dd class="timeline-date">Febrero a agosto de 2024</dd>
-                        <dd>
-                            <ul>
-                                <li>Migré un flujo de datos de Tableau Prep a Dataiku y reduje su ejecución de 1 hora a 20 minutos.</li>
-                                <li>Automaticé flujos de datos de la cadena de suministro con Python y SQL, lo que redujo el procesamiento manual.</li>
-                                <li>Desarrollé y mantuve tablas en BigQuery para varias áreas del negocio.</li>
-                                <li>Participé en el diseño de aplicaciones internas para centros de distribución.</li>
-                            </ul>
-                        </dd>
-                    </div>
+                <article class="job">
+                    <h3>Analista de Datos</h3>
+                    <p>BI&amp;DATA (Walmart Chile)</p>
+                    <p class="job-date">Febrero a agosto de 2024</p>
+                    <ul>
+                        <li>Migré un flujo de datos de Tableau Prep a Dataiku y reduje su ejecución de 1 hora a 20 minutos.</li>
+                        <li>Automaticé flujos de datos de la cadena de suministro con Python y SQL, lo que redujo el procesamiento manual.</li>
+                        <li>Desarrollé y mantuve tablas en BigQuery para varias áreas del negocio.</li>
+                        <li>Investigué cómo aplicar machine learning en los flujos de Dataiku, como parte del Proyecto Semillero.</li>
+                        <li>Participé en el diseño de aplicaciones internas para centros de distribución.</li>
+                    </ul>
+                </article>
+                <dl class="education">
                     <div>
                         <dt>Ingeniería de Ejecución en Informática</dt>
                         <dd>Universidad de las Américas</dd>
-                        <dd class="timeline-date">2020 a 2024</dd>
+                        <dd class="job-date">2020 a 2024</dd>
                     </div>
                     <div>
                         <dt>Idiomas</dt>
@@ -182,19 +190,54 @@
                 <dl class="skills">
                     <div>
                         <dt>Análisis y visualización</dt>
-                        <dd>SQL, Python, pandas, Power BI, Tableau, Tableau Prep, Looker Studio, Streamlit</dd>
+                        <dd>
+                            <ul class="chips">
+                                <li>SQL</li>
+                                <li>Python</li>
+                                <li>pandas</li>
+                                <li>Power BI</li>
+                                <li>Tableau</li>
+                                <li>Tableau Prep</li>
+                                <li>Looker Studio</li>
+                                <li>Streamlit</li>
+                            </ul>
+                        </dd>
                     </div>
                     <div>
                         <dt>Ingeniería de datos</dt>
-                        <dd>dbt, Snowflake, BigQuery, Dataiku, PostgreSQL, Airflow, modelado dimensional</dd>
+                        <dd>
+                            <ul class="chips">
+                                <li>dbt</li>
+                                <li>Snowflake</li>
+                                <li>BigQuery</li>
+                                <li>Dataiku</li>
+                                <li>PostgreSQL</li>
+                                <li>Airflow</li>
+                                <li>Modelado dimensional</li>
+                            </ul>
+                        </dd>
                     </div>
                     <div>
                         <dt>Nube e infraestructura</dt>
-                        <dd>AWS S3, Terraform, Docker, Git</dd>
+                        <dd>
+                            <ul class="chips">
+                                <li>AWS S3</li>
+                                <li>Terraform</li>
+                                <li>Docker</li>
+                                <li>Git</li>
+                            </ul>
+                        </dd>
                     </div>
                     <div>
                         <dt>Machine learning</dt>
-                        <dd>scikit-learn, Random Forest, KMeans, series de tiempo</dd>
+                        <dd>
+                            <ul class="chips">
+                                <li>scikit-learn</li>
+                                <li>Random Forest</li>
+                                <li>KMeans</li>
+                                <li>Series de tiempo</li>
+                            </ul>
+                        </dd>
                     </div>
                 </dl>
             </div>

@@ -91,7 +91,64 @@ function setupImageLightbox() {
     });
 }
 
+// Menú: baja al pasar la portada y sube al volver arriba
+function setupNavbar() {
+    const navbar = document.querySelector('.navbar');
+    const hero = document.querySelector('.hero');
+    if (!navbar || !hero) return;
+
+    function update() {
+        navbar.classList.toggle('visible', window.scrollY > hero.offsetHeight * 0.5);
+    }
+
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+
+    // Subraya en el menú la sección que se está viendo
+    const links = navbar.querySelectorAll('.nav-links a');
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            links.forEach(function (link) {
+                if (link.hash === '#' + entry.target.id) {
+                    link.classList.toggle('active', entry.isIntersecting);
+                }
+            });
+        });
+    }, { rootMargin: '-45% 0px -54% 0px' });
+
+    document.querySelectorAll('.section').forEach(function (section) {
+        observer.observe(section);
+    });
+}
+
+// Los elementos aparecen a medida que se baja por la página
+function setupReveal() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('in');
+            observer.unobserve(entry.target);
+        });
+    }, { threshold: 0.12 });
+
+    const groups = ['.section h2', '.project', '.more-title', '.more-projects', '.job',
+        '.education > div', '.skills > div', '.contact-content > *'];
+
+    groups.forEach(function (selector) {
+        document.querySelectorAll(selector).forEach(function (el, i) {
+            el.style.setProperty('--delay', (i % 2) * 0.12 + 's');
+            el.classList.add('reveal');
+            observer.observe(el);
+        });
+    });
+}
+
 document.addEventListener('DOMContentLoaded', function () {
+    setupNavbar();
+    setupReveal();
     setupContactForm();
     setupDashboardDownload();
     setupImageLightbox();
