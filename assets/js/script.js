@@ -143,7 +143,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // ----------------------------------------------------------------------------------------------------------------------------------//
 //Dashboard logic
-const dashboardFilePath = 'Dashboard ventas.pbix';
+const dashboardFilePath = 'assets/files/dashboard-ventas.pbix';
 const dashboardFileName = 'Dashboard ventas.pbix'; 
 
 // Elementos del DOM
