@@ -3,379 +3,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio de Mauro Valenzuela Tobar</title>
+    <title>Mauro Valenzuela Tobar | Analista de Datos y Data Engineer Junior</title>
+    <meta name="description" content="Analista de Datos y Data Engineer Junior en Santiago, Chile. Pipelines con Python, SQL, dbt y Snowflake, y dashboards en Power BI. Inglés avanzado.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mvt3.github.io/">
+    <meta property="og:title" content="Mauro Valenzuela Tobar | Analista de Datos y Data Engineer Junior">
+    <meta property="og:description" content="Pipelines con Python, SQL, dbt y Snowflake, y dashboards en Power BI. Santiago, Chile.">
+    <meta property="og:image" content="https://mvt3.github.io/assets/img/perfil.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <!-- Uso de awesome--> 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> 
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+    <script src="assets/js/script.js" defer></script>
 </head>
 <body>
-    <!-- Sección de bienvenida -->
-    <section id="welcome" class="welcome-section">
-        <div class="welcome-content">
-            <h1>Bienvenido a mi portafolio</h1>
-            <h2>Ciencia de Datos & Análisis</h2>
-            <div class="scroll-indicator">
-                <p>Scroll para explorar</p>
-                <i class="fas fa-chevron-down bounce"></i>
-            </div>
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="container navbar-content">
+            <a href="#inicio" class="nav-logo">Mauro Valenzuela</a>
+            <nav class="nav-links" aria-label="Principal">
+                <a href="#proyectos">Proyectos</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
         </div>
-    </section>
+    </header>
 
-    <!-- barra de navegación -->
-    <nav id="navbar" class="navbar">
-        <div class="navbar-container">
-            <div class="nav-logo">
-                <a href="#welcome">Mauro Valenzuela Tobar</a>
-            </div>
-            <div class="nav-links">
-                <a href="#about">Sobre mí</a>
-                <a href="#portfolio">Portafolio</a>
-                <a href="#contact">Contacto</a>
-            </div>
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/mauro-valenzuela-tobar" target="_blank" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/Mvt3" target="_blank" aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://kaggle.com/maurovt/code" target="_blank" aria-label="Kaggle">
-                    <i class="fab fa-kaggle"></i>
-                </a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Contenedor principal -->
-    <main class="main-container">
-        <!-- Sección oabout me -->
-        <section id="about" class="section">
-            <div class="section-header">
-                <h2>Sobre mí</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="assets/img/perfil.jpg" alt="Mauro Valenzela Tobar">
-                </div>
-                <div class="about-text">
-                    <p>Tengo 26 años y me titulé como ingeniero de ejecución informática con un fuerte interés en el campo de los datos. Me apasiona descubrir patrones en los datos y convertirlos en conocimiento útil mediante técnicas como análisis estadístico, machine learning y visualización de datos.
-                        He dedicado tiempo a formarme en herramientas como Python, SQL, Pandas, scikit-learn y Power BI, además de familiarizarme con conceptos de cloud computing y big data.
-                        Me considero una persona proactiva, curiosa, con orientación al trabajo en equipo y muchas ganas de seguir aprendiendo y asumir nuevos desafíos en tecnología y ciencia de datos.</p>
-                    
-                    <div class="skills-container">
-                        <h3>Habilidades técnicas</h3>
-                        <div class="skills-grid">
-                            <div class="skill-item">Python</div>
-                            <div class="skill-item">SQL</div>
-                            <div class="skill-item">Power BI</div>
-                            <div class="skill-item">Machine Learning</div>
-                            <div class="skill-item">Deep Learning</div>
-                            <div class="skill-item">Visualización de Datos</div>
-                            <div class="skill-item">Estadística</div>
-                            <div class="skill-item">Big Data</div>
-                            <div class="skill-item">Ingeniería de datos</div>
-                        </div>
+    <main>
+        <!-- Presentación -->
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Mauro Valenzuela Tobar</h1>
+                    <p class="hero-role">Analista de Datos y Data Engineer Junior</p>
+                    <p class="hero-summary">Ingeniero en informática enfocado en datos. Construyo pipelines con Python, SQL, dbt y Snowflake, y dashboards en Power BI. Trabajé como Analista de Datos en BI&amp;DATA (Walmart Chile).</p>
+                    <p class="hero-facts">Santiago, Chile. Inglés avanzado, alemán básico.</p>
+                    <div class="actions">
+                        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+                        <a href="https://www.linkedin.com/in/mauro-valenzuela-tobar" class="btn" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                        <a href="https://github.com/Mvt3" class="btn" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
                     </div>
                 </div>
+                <img src="assets/img/perfil.jpg" alt="Foto de Mauro Valenzuela Tobar" class="hero-photo" width="800" height="800">
             </div>
         </section>
 
-        <!-- Sección proyectoss    -->
-        <section id="portfolio" class="section">
-            <div class="section-header">
-                <h2>Portafolio</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="portfolio-grid">
-                <!-- Pr 6 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="https://www.kaggle.com/code/maurovt/clustering-classification" target="_blank">
-                            <img src="assets/img/proyectos/clustering-classification.jpg" alt="Proyecto 6">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
+        <!-- Proyectos -->
+        <section id="proyectos" class="section">
+            <div class="container">
+                <h2>Proyectos</h2>
+                <div class="projects">
+
+                    <article class="project project-featured">
+                        <a href="elt.html" class="project-image project-image-diagram">
+                            <img src="assets/img/elt/workflow.png" alt="Diagrama del pipeline: Python, S3, Snowflake, dbt y Looker Studio">
                         </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Modelo clustering + clasificación</h3>
-                        <p>Desarrollo de un modelo de clasificación con random forest para predecir perfiles de clientes a partir de segmentación RFM y clustering con KMeans.</p>
-                        <div class="portfolio-tags">
-                            <span>Python</span>
-                            <span>Pandas</span>
-                            <span>Scikit-learn</span>
-                            <span>Kaggle</span>
-                            <span>KMeans</span>
-                    
-                        </div>
-                    </div>
-                </div>
-                <!-- Pr 1 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="https://www.kaggle.com/code/maurovt/sales-forecasting-with-temporal-fusion-transformer" target="_blank">
-                            <img src="assets/img/proyectos/sales-forecasting.jpg" alt="Proyecto 1">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
+                        <div class="project-info">
+                            <h3><a href="elt.html">Pipeline ELT con S3, Snowflake y dbt</a></h3>
+                            <p>Lleva las calificaciones de películas de MovieLens 20M desde archivos CSV hasta un modelo estrella en Snowflake, listo para consultar en Looker Studio.</p>
+                            <ul>
+                                <li>Python sube los archivos a S3 solo cuando cambian, y Terraform crea el bucket.</li>
+                                <li>dbt transforma los datos y prueba su calidad: unicidad, nulos, relaciones y rangos.</li>
+                                <li>Ambientes separados de desarrollo y producción.</li>
+                            </ul>
+                            <p class="project-stack">Python, SQL, dbt, Snowflake, AWS S3, Terraform, Looker Studio</p>
+                            <div class="actions">
+                                <a href="elt.html" class="btn btn-primary">Ver detalle</a>
+                                <a href="https://github.com/Mvt3/ELT-DBT-SNOW" class="btn" target="_blank" rel="noopener">Código</a>
                             </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Análisis predictivo de ventas (Forecasting)</h3>
-                        <p>Desarrollo de un modelo de aprendizaje profundo basado en la arquitectura Temporal Fusion Transformer para predecir las ventas semanales de Walmart.</p>
-                        <div class="portfolio-tags">
-                            <span>Python</span>
-                            <span>Pandas</span>
-                            <span>pytorch_forecasting</span>
-                            <span>Kaggle</span>
-                           
                         </div>
-                    </div>
+                    </article>
+
+                    <article class="project">
+                        <a href="etl.html" class="project-image project-image-diagram">
+                            <img src="assets/img/etl/workflow.jpg" alt="Diagrama del proceso: archivos JSON, Python, base relacional y consultas SQL" loading="lazy">
+                        </a>
+                        <div class="project-info">
+                            <h3><a href="etl.html">ETL financiero: de JSON de MongoDB a un modelo dimensional</a></h3>
+                            <p>Transforma con Python datos de clientes, cuentas y más de 88.000 transacciones, los carga en 7 tablas relacionales y responde preguntas de negocio con SQL.</p>
+                            <p class="project-stack">Python, pandas, SQL, SQLite, modelado dimensional</p>
+                            <div class="actions">
+                                <a href="etl.html" class="btn btn-primary">Ver detalle</a>
+                                <a href="https://github.com/Mvt3/ETL-json-to-rdbs-" class="btn" target="_blank" rel="noopener">Código</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <a href="dashboard.html" class="project-image">
+                            <img src="assets/img/dashboard/vista-principal.jpg" alt="Dashboard de ventas 2023 en Power BI" loading="lazy">
+                        </a>
+                        <div class="project-info">
+                            <h3><a href="dashboard.html">Dashboard de ventas en Power BI</a></h3>
+                            <p>Sigue ventas, costos, canales y vendedores, con filtros por mes y región. Muestra que los costos superaron a las ventas y dejaron un margen de -6,96% en 2023 (datos de prueba).</p>
+                            <p class="project-stack">Power BI, KPIs, análisis de ventas</p>
+                            <div class="actions">
+                                <a href="dashboard.html" class="btn btn-primary">Ver detalle</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <a href="https://github.com/Mvt3/Streamlit-sales-dashboard" class="project-image" target="_blank" rel="noopener">
+                            <img src="assets/img/proyectos/streamlit-sales.jpg" alt="Gráficos de ventas por categoría y región en la aplicación" loading="lazy">
+                        </a>
+                        <div class="project-info">
+                            <h3><a href="https://github.com/Mvt3/Streamlit-sales-dashboard" target="_blank" rel="noopener">Aplicación web de análisis de ventas</a></h3>
+                            <p>Explora 9.800 registros de ventas por fecha, zona, cliente y producto, y estima ventas futuras con un modelo Random Forest. Si lleva un tiempo sin uso, la aplicación pide reactivarla y tarda un momento.</p>
+                            <p class="project-stack">Python, Streamlit, Plotly, scikit-learn</p>
+                            <div class="actions">
+                                <a href="https://github.com/Mvt3/Streamlit-sales-dashboard" class="btn btn-primary" target="_blank" rel="noopener">Código</a>
+                                <a href="https://sales-dashboard-withrf.streamlit.app" class="btn" target="_blank" rel="noopener">Abrir aplicación</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <a href="https://www.kaggle.com/code/maurovt/sales-forecasting-with-temporal-fusion-transformer" class="project-image project-image-diagram" target="_blank" rel="noopener">
+                            <img src="assets/img/proyectos/sales-forecasting.jpg" alt="Gráfico de predicciones comparadas con valores reales" loading="lazy">
+                        </a>
+                        <div class="project-info">
+                            <h3><a href="https://www.kaggle.com/code/maurovt/sales-forecasting-with-temporal-fusion-transformer" target="_blank" rel="noopener">Predicción de ventas semanales de Walmart</a></h3>
+                            <p>Pronostica ventas semanales con un modelo Temporal Fusion Transformer, sobre un dataset público de Kaggle, y compara las predicciones con los valores reales.</p>
+                            <p class="project-stack">Python, pandas, PyTorch Forecasting</p>
+                            <div class="actions">
+                                <a href="https://www.kaggle.com/code/maurovt/sales-forecasting-with-temporal-fusion-transformer" class="btn btn-primary" target="_blank" rel="noopener">Ver notebook</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
 
-                <!-- Pr 2 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="https://www.kaggle.com/code/maurovt/engagement-classification-model" target="_blank">
-                            <img src="assets/img/proyectos/engagement-classification.jpg" alt="Proyecto 2">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Clasificación de engagement en redes sociales</h3>
-                        <p>Desarrollo de un modelo predictivo de clasificación para anticipar el nivel de engagement median un algoritmo de random forest.</p>
-                        <div class="portfolio-tags">
-                            <span>Python</span>
-                            <span>Pandas</span>
-                            <span>scikit-learn</span>
-                            <span>Kaggle</span>
-                            
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pr 3 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="https://sales-dashboard-withrf.streamlit.app" target="_blank">
-                            <img src="assets/img/proyectos/streamlit-sales.jpg" alt="Proyecto 3">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Dashboard interactivo de ventas</h3>
-                        <p>Desarrollo de una aplicación para visualizar y analizar datos los datos de ventas, como también predecir valores futuros mediante random forest.</p>
-                        <div class="portfolio-tags">
-                            <span>Python</span>
-                            <span>streamlit</span>
-                            <span>scikit-learn</span>
-                            <span>plotly</span>
-                            <a href="https://github.com/Mvt3/Streamlit-sales-dashboard" target="_blank"><span>Repositorio github</span></a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <!-- Pr 9 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="https://github.com/Mvt3/scraping-sentiment" target="_blank">
-                            <img src="assets/img/proyectos/scraping-sentiment.jpg" alt="Proyecto 9">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>App (de escritorio) de análisis de sentimientos</h3>
-                        <p>Desarrollo de una aplicación para scrapear y analizar los comentarios (en Reddit) y así obtener una apreciación general sobre el tópico o tema ingresado.</p>
-                        <div class="portfolio-tags">
-                            <span>Python</span>
-                            <span>VADER</span>
-                            <span>PyQt5</span>
-                            <span>Scraping</span>
-                            <a href="https://github.com/Mvt3/scraping-sentiment" target="_blank"><span>Repositorio github</span></a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pr 4 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="dashboard.html" target="_blank">
-                            <img src="assets/img/dashboard/vista-principal.jpg" alt="Proyecto 4">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Dashboard Power Bi</h3>
-                        <p>Creación de un dashboard interactivo para visualizar KPIs de negocio y tendencias temporales.</p>
-                        <div class="portfolio-tags">
-                            <span>Visualización</span>
-                            <span>Power BI</span>
-                            <span>Análisis</span>
-                            <span>Dataset de pruebas</span>
-                            
-                        </div>
-                    </div>
-                </div>
-                <!-- Pr 5 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="https://public.tableau.com/app/profile/mauro.valenzuela/viz/Bookstore_dashboard/Dashboard1?publish=yes" target="_blank">
-                            <img src="assets/img/proyectos/tableau-bookstore.jpg" alt="Proyecto 5">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Dashboard Tableau</h3>
-                        <p>Este proyecto explora los libros más vendidos en Amazon durante una década, utilizando visualizaciones en Tableau para revelar patrones de lectura, géneros predominantes y autores más rentables.</p>
-                        <div class="portfolio-tags">
-                            <span>Visualización</span>
-                            <span>Tableau</span>
-                            <span>Análisis</span>
-                            <span>Dataset de pruebas</span>
-                            
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pr 7 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="etl.html" target="_blank">
-                            <img src="assets/img/etl/workflow.jpg" alt="Proyecto 7">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Proyecto ETL</h3>
-                        <p>Este proyecto implementa un pipeline ETL desde archivos JSON originados en MongoDB, transformando datos financieros de clientes, cuentas y transacciones mediante Python y almacenándolos en una base de datos relacional. 
-                            Finalmente, se exploran los datos a través de consultas SQL que responden preguntas de negocio clave.</p>
-                        <div class="portfolio-tags">
-                            <span>ETL</span>
-                            <span>Python</span>
-                            <span>RDBS</span>
-                            <span>MongoDB</span>
-                            <span>SQL</span>
-                            
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pr 8 -->
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <a href="elt.html" target="_blank">
-                            <img src="assets/img/elt/workflow.png" alt="Proyecto 8">
-                            <div class="portfolio-overlay">
-                                <i class="fas fa-external-link-alt"></i>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Proyecto ELT</h3>
-                        <p>Este proyecto implementa un pipeline ELT que procesa datasets de ratings de películas de Netflix. 
-                            El sistema utiliza un script de Python que monitorea cambios en Amazon S3, ejecuta comandos en Snowflake, 
-                            realiza transformaciones con dbt, pasa pruebas de calidad y almacena los datos en tablas de producción para su consumo 
-                            en Looker Studio..</p>
-                        <div class="portfolio-tags">
-                            <span>ELT</span>
-                            <span>Python</span>
-                            <span>terraform</span>
-                            <span>data build tool (DBT)</span>
-                            <span>Snowflake</span>
-                            
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-            <div style="text-align: center; margin-top: 40px; font-size: 1.1rem;">
-        Para ver más proyectos y notebooks visita mi perfil de Kaggle 👉 
-        <a href="https://www.kaggle.com/maurovt" target="_blank" style="font-weight: bold; color: #007bff;">@maurovt</a>
-        </section>
-
-        <!-- Sección contacto -->
-        <section id="contact" class="section">
-            <div class="section-header">
-                <h2>Contacto</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <p>Actualmente busco nuevas oportunidades profesionales. Si crees que mi perfil encaja contigo o tu empresa, estaré encantado de conversar.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:mauro.valenzuelatobar@gmail.com">mauro.valenzuelatobar@gmail.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                             <span>+56 9 7136 2581</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Santiago(RM), Chile</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Nombre" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Tú email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" placeholder="Asunto" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" placeholder="Mensaje" required></textarea>
-                        </div>
-                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
-                        <div id="form-status" class="form-status"></div>
-                    </form>
-                </div>
+                <h3 class="more-title">Otros proyectos</h3>
+                <ul class="more-projects">
+                    <li><a href="https://www.kaggle.com/code/maurovt/clustering-classification" target="_blank" rel="noopener">Segmentación de clientes</a> con RFM y KMeans, y clasificación de perfiles con Random Forest.</li>
+                    <li><a href="https://www.kaggle.com/code/maurovt/engagement-classification-model" target="_blank" rel="noopener">Clasificación de engagement</a> en redes sociales con Random Forest.</li>
+                    <li><a href="https://github.com/Mvt3/scraping-sentiment" target="_blank" rel="noopener">Análisis de sentimiento en Reddit</a>, aplicación de escritorio con PyQt5 y VADER.</li>
+                    <li><a href="https://public.tableau.com/app/profile/mauro.valenzuela/viz/Bookstore_dashboard/Dashboard1?publish=yes" target="_blank" rel="noopener">Dashboard en Tableau</a> sobre los libros más vendidos en Amazon durante una década.</li>
+                    <li><a href="https://www.kaggle.com/maurovt" target="_blank" rel="noopener">Más notebooks en Kaggle</a>.</li>
+                </ul>
             </div>
         </section>
 
-        
-</div>
+        <!-- Experiencia y formación -->
+        <section id="experiencia" class="section section-alt">
+            <div class="container">
+                <h2>Experiencia y formación</h2>
+                <dl class="timeline">
+                    <div>
+                        <dt>Analista de Datos</dt>
+                        <dd>BI&amp;DATA (Walmart Chile)</dd>
+                        <dd class="timeline-date">Febrero a agosto de 2024</dd>
+                        <!-- PENDIENTE: agregar 2 o 3 tareas o logros reales de este trabajo -->
+                    </div>
+                    <div>
+                        <dt>Ingeniería de Ejecución en Informática</dt>
+                        <dd>Universidad de las Américas</dd>
+                        <dd class="timeline-date">2020 a 2024</dd>
+                    </div>
+                    <div>
+                        <dt>Idiomas</dt>
+                        <dd>Español nativo, inglés avanzado, alemán básico</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="section">
+            <div class="container">
+                <h2>Habilidades</h2>
+                <dl class="skills">
+                    <div>
+                        <dt>Análisis y visualización</dt>
+                        <dd>SQL, Python, pandas, Power BI, Tableau, Looker Studio, Streamlit</dd>
+                    </div>
+                    <div>
+                        <dt>Ingeniería de datos</dt>
+                        <dd>dbt, Snowflake, BigQuery, PostgreSQL, Airflow, modelado dimensional</dd>
+                    </div>
+                    <div>
+                        <dt>Nube e infraestructura</dt>
+                        <dd>AWS S3, Terraform, Docker, Git</dd>
+                    </div>
+                    <div>
+                        <dt>Machine learning</dt>
+                        <dd>scikit-learn, Random Forest, KMeans, series de tiempo</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="section section-alt">
+            <div class="container contact-content">
+                <div>
+                    <h2>Contacto</h2>
+                    <p>Busco trabajo como Analista de Datos o Data Engineer Junior. Escríbeme por correo, teléfono o con el formulario.</p>
+                    <ul class="contact-details">
+                        <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:mauro.valenzuelatobar@gmail.com">mauro.valenzuelatobar@gmail.com</a></li>
+                        <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+56971362581">+56 9 7136 2581</a></li>
+                        <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Santiago, Chile</li>
+                    </ul>
+                </div>
+                <form id="contactForm">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <label for="subject">Asunto</label>
+                    <input type="text" id="subject" name="subject" required>
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" required></textarea>
+                    <button type="submit" class="btn btn-primary submit-btn">Enviar mensaje</button>
+                    <p id="form-status" class="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="footer-content">
-            <p>&copy; 2025 Mauro Valenzuela Tobar</p>
+        <div class="container footer-content">
+            <p>Mauro Valenzuela Tobar</p>
             <div class="footer-social">
-                <a href="https://www.linkedin.com/in/mauro-valenzuela-tobar" target="_blank" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/Mvt3" target="_blank" aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://kaggle.com/maurovt/code" target="_blank" aria-label="Kaggle">
-                    <i class="fab fa-kaggle"></i>
-                </a>
+                <a href="https://www.linkedin.com/in/mauro-valenzuela-tobar" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/Mvt3" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.kaggle.com/maurovt" target="_blank" rel="noopener">Kaggle</a>
             </div>
         </div>
     </footer>
-
-    <script src="assets/js/script.js"></script>
 </body>
 </html>
-

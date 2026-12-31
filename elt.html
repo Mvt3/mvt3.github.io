@@ -2,14 +2,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio ETL Dashboard</title>
+    <title>Pipeline ELT con S3, Snowflake y dbt | Mauro Valenzuela</title>
     <link rel="stylesheet" href="assets/css/elt.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> 
 </head>
 <body>
     <div class="container">
+        <p><a href="index.html#proyectos">Volver al portfolio</a></p>
         <!-- Título proyecto -->
-        <h1>Proyecto ELT - Dashboard</h1>
+        <h1>Pipeline ELT con S3, Snowflake y dbt</h1>
 
         <!-- Workflow ELT -->
         <div class="dashboard-section">
@@ -23,7 +24,7 @@
         <!-- Fuente de datos (Grouplens) -->
         <div class="dashboard-section">
             <h2 class="section-title">Fuente de datos - Grouplens</h2>
-            <p class="section-description">Dataset original almacenado en Grouplens. Haz clic en la imagen para acceder al dataset.</p>
+            <p class="section-description">Dataset MovieLens 20M, publicado por GroupLens. Haz clic en la imagen para acceder al dataset.</p>
             <div class="grouplens-container">
                 <a href="https://grouplens.org/datasets/movielens/20m/" class="grouplens-link" target="_blank">
                     <img src="assets/img/icons/grouplens.png" alt="grouplens Logo" class="grouplens-logo">
@@ -63,7 +64,7 @@ Tablas de dimensiones:
                     <img src="assets/img/icons/python.png" alt="main.py" class="python-image">
                     <div class="python-description">
                         <strong>main.py</strong><br>
-                        Orquestación del proceso ETL completo, 
+                        Orquestación del proceso ELT completo
                     </div></a>
                 </div>
                 <a href="https://github.com/Mvt3/ELT-DBT-SNOW/blob/main/main.tf" target="_blank"> <div class="python-container">
@@ -121,9 +122,9 @@ Tablas de dimensiones:
                     <img src="assets/img/icons/github.png" alt="GitHub Logo" class="github-logo">
                 </a>
             </div>
-            <p class="section-description">Este proyecto ETL fue desarrollado sin el uso de herramientas especializadas de orquestación como Apache Airflow, Luigi o Prefect, ni librerías ETL de alto nivel.
+            <p class="section-description">Este proyecto ELT fue desarrollado sin el uso de herramientas especializadas de orquestación como Apache Airflow, Luigi o Prefect, ni librerías ETL de alto nivel.
 El flujo de extracción, transformación y carga se implementó utilizando Snowflake y dbt, incluyendo pruebas de calidad de los datos para asegurar su consistencia e integridad.
-Cabe destacar que el dashboard incluido no está tan elaborado, ya que la finalidad principal del proyecto era procesar y preparar los datos para análisis, no crear visualizaciones avanzadas.</p>
+El foco del proyecto es procesar y preparar los datos para análisis; el dashboard muestra que las tablas de producción quedan listas para consumirse.</p>
         </div>
     </div>
 
@@ -131,7 +132,7 @@ Cabe destacar que el dashboard incluido no está tan elaborado, ya que la finali
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <p>&copy; 2025 Mauro Valenzuela Tobar</p>
+            <p>&copy; 2026 Mauro Valenzuela Tobar</p>
             <div class="footer-social">
                 <a href="https://www.linkedin.com/in/mauro-valenzuela-tobar" target="_blank" aria-label="LinkedIn">
                     <i class="fab fa-linkedin"></i>
